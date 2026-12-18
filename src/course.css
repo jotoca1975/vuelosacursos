@@ -1,0 +1,24 @@
+/* La tarjeta prioriza el centro; las fechas quedan deliberadamente secundarias. */
+.centre-name {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.65rem, 3.5vw, 2.35rem);
+  font-weight: 600;
+  line-height: 1.12;
+  color: #2d2434;
+}
+.centre-name span {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: .58em;
+  font-weight: 600;
+  color: #675b6b;
+  white-space: nowrap;
+}
+.course-dates { margin: 8px 0 0; font-size: .94rem; color: #675f69; }
+.selected-course, .preview { margin: 26px 0; padding: 26px; background: #f3edf5; border: 2px solid #dfcee5; border-radius: 16px; }
+.suggestions { border: 2px solid #5c4a64; border-radius: 8px; overflow: hidden; background: #fff; margin-top: -8px; }
+.suggestions button { display: block; width: 100%; border: 0; border-bottom: 1px solid #e5dce7; padding: 13px; text-align: left; background: #fff; font: inherit; cursor: pointer; }
+.suggestions button:hover { background: #f3edf5; }
+.suggestions span { color: #675f69; }
+.preview h2 { font-family: Georgia, serif; font-size: 2rem; font-weight: 500; margin: 10px 0; }
+.preview .comment { margin-top: 14px; }
